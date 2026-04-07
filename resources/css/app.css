@@ -1,0 +1,12 @@
+/* Responsive pagination hiding */
+@media (max-width: 768px) {
+    .hide-mobile {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1199px) {
+    .hide-tablet {
+        display: none !important;
+    }
+}

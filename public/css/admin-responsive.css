@@ -1,0 +1,201 @@
+/* Custom responsive fixes for AdminLTE admin panel with Tailwind integration */
+/* Organized for consistency, modernity, and no conflicts. Uses CSS variables for standardization. */
+
+/* CSS Variables for Consistency */
+:root {
+--font-base: 14px;
+--font-heading-scale: 1.2;
+--btn-padding: 0.5rem 1rem;
+--btn-font-size: 14px;
+--icon-size-navbar: 18px;
+--icon-size-sidebar: 16px;
+--icon-size-pagination: 14px;
+--sidebar-width: 250px;
+--color-primary: #007bff;
+--color-success: #28a745;
+--color-gray: #6c757d;
+--border-radius: 0.25rem; /* Flat, clean */
+--shadow: 0 1px 3px rgba(0,0,0,0.1); /* Subtle for modern look */
+}
+
+/* Global Styles */
+body {
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+font-size: var(--font-base);
+line-height: 1.5;
+color: #495057;
+}
+
+h1, h2, h3, h4, h5, h6 {
+font-weight: 600;
+margin-bottom: 0.5rem;
+color: #212529;
+}
+
+h1 { font-size: calc(var(--font-base) * var(--font-heading-scale) * 2); }
+h2 { font-size: calc(var(--font-base) * var(--font-heading-scale) * 1.5); }
+h3 { font-size: calc(var(--font-base) * var(--font-heading-scale)); }
+
+/* Buttons */
+.btn {
+padding: var(--btn-padding);
+font-size: var(--btn-font-size);
+border-radius: var(--border-radius);
+border: 1px solid transparent;
+transition: all 0.15s ease-in-out;
+box-shadow: var(--shadow);
+}
+.btn-primary { background-color: var(--color-primary); border-color: var(--color-primary); }
+.btn-success { background-color: var(--color-success); border-color: var(--color-success); }
+.btn:hover { box-shadow: 0 2px 4px rgba(0,0,0,0.15); }
+
+/* Navbar & Sidebar Icons */
+.main-header .navbar-nav .nav-link i {
+font-size: var(--icon-size-navbar);
+width: var(--icon-size-navbar);
+height: var(--icon-size-navbar);
+line-height: var(--icon-size-navbar);
+}
+.main-sidebar .nav-icon {
+font-size: var(--icon-size-sidebar);
+width: var(--icon-size-sidebar);
+height: var(--icon-size-sidebar);
+line-height: var(--icon-size-sidebar);
+}
+
+/* Pagination Enhancements */
+.rounded-l-md svg, .rounded-r-md svg {
+width: var(--icon-size-pagination) !important;
+height: var(--icon-size-pagination) !important;
+}
+
+.adminlte-theme .card-footer nav {
+display: flex !important;
+flex-wrap: wrap !important;
+justify-content: center !important;
+gap: 0.75rem !important;
+width: 100% !important;
+}
+
+.adminlte-theme .card-footer .inline-flex.items-center {
+padding: 0.75rem 1rem !important;
+margin: 0 0.25rem !important;
+border-radius: var(--border-radius) !important;
+font-size: 14px !important;
+transition: all 0.2s ease !important;
+min-width: 3rem !important;
+text-align: center !important;
+border: 1px solid #dee2e6 !important;
+}
+.adminlte-theme .card-footer .inline-flex.items-center:hover {
+background-color: rgba(0, 123, 255, 0.1) !important;
+color: var(--color-primary) !important;
+border-color: var(--color-primary) !important;
+}
+.adminlte-theme .card-footer .inline-flex.items-center[aria-current="page"] {
+background-color: var(--color-primary) !important;
+color: white !important;
+font-weight: 600 !important;
+box-shadow: var(--shadow) !important;
+border: 2px solid #0056b3 !important;
+}
+
+/* Responsive Pagination Control */
+.pagination li { display: inline-flex !important; }
+
+/* HP (≤767px): max 5 nomor + prev/next */
+@media (max-width: 767px) {
+.pagination li { display: none !important; }
+
+```
+/* selalu tampil prev & next */
+.pagination li:first-child,
+.pagination li:last-child {
+    display: inline-flex !important;
+}
+
+/* halaman aktif */
+.pagination li.active {
+    display: inline-flex !important;
+}
+
+/* max 2 sebelum aktif */
+.pagination li.active.prev ~ li,
+.pagination li.active ~ li.prev {
+    display: inline-flex !important;
+}
+
+.pagination li.active ~ li:nth-child(-n+2),
+.pagination li:nth-last-child(-n+2).active {
+    display: inline-flex !important;
+}
+
+/* max 2 sesudah aktif */
+.pagination li.active + li,
+.pagination li.active + li + li {
+    display: inline-flex !important;
+}
+}
+
+
+/* Tablet (768px–1199px): max ±10 nomor */
+@media (min-width: 768px) and (max-width: 1199px) {
+.pagination li { display: none !important; }
+.pagination li:first-child,
+.pagination li:last-child,
+.pagination li.active,
+.pagination li.active ~ li:nth-child(-n+10) {
+display: inline-flex !important;
+}
+}
+
+/* Desktop (≥1200px): show all */
+@media (min-width: 1200px) {
+.pagination li { display: inline-flex !important; }
+}
+
+/* Layout Styles */
+.main-sidebar {
+width: var(--sidebar-width);
+box-shadow: var(--shadow);
+}
+.content-wrapper {
+flex: 1;
+min-height: calc(100vh - 60px);
+}
+.main-header .navbar {
+box-shadow: var(--shadow);
+background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+/* Table Responsive */
+.table-responsive { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table th, .table td { padding: 0.75rem; font-size: var(--font-base); vertical-align: middle; }
+.table-sm th, .table-sm td { padding: 0.5rem; }
+
+/* Mobile Adjustments (≤768px) */
+@media (max-width: 768px) {
+.main-header .nav-link[data-widget="pushmenu"] i {
+font-size: calc(var(--icon-size-navbar) - 2px);
+}
+.main-sidebar {
+width: 100% !important;
+transform: translateX(-100%);
+}
+.content-wrapper { width: 100% !important; margin-left: 0 !important; }
+.main-header .navbar { padding: 0.5rem 1rem; }
+.wrapper { overflow-x: hidden; }
+.table th, .table td { font-size: 12px; padding: 0.5rem; }
+.btn { padding: 0.4rem 0.8rem; font-size: 13px; }
+}
+
+/* Tablet Adjustments (769–992px) */
+@media (max-width: 992px) and (min-width: 769px) {
+.content-wrapper { margin-left: 0; }
+.main-sidebar { width: var(--sidebar-width); }
+}
+
+/* Desktop Adjustments (≥993px) */
+@media (min-width: 993px) {
+.main-sidebar { position: fixed; height: 100vh; }
+}

@@ -1,0 +1,2 @@
+[01-Oct-2025 03:55:21 UTC] PHP Fatal error:  Constant expression contains invalid operations in /home/tqxbscfi/lyzeestore/vendor/psy/psysh/src/ExecutionLoopClosure.php(52) : eval()'d code on line 1
+[01-Oct-2025 03:56:05 UTC] PHP Fatal error:  Constant expression contains invalid operations in /home/tqxbscfi/lyzeestore/vendor/psy/psysh/src/ExecutionLoopClosure.php(52) : eval()'d code on line 1

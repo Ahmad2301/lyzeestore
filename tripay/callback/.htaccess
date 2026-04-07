@@ -1,0 +1,23 @@
+# Tripay Callback Security - IP Whitelist
+# Only allow specific Tripay IP addresses to access PHP files
+# All other IPs will receive 403 Forbidden
+
+<Files "*.php">
+    Require ip 203.0.113.45
+    Require ip 203.0.113.46
+    Require ip 203.0.113.47
+</Files>
+
+# Deny access to .htaccess file itself
+<Files ".htaccess">
+    Require all denied
+</Files>
+
+# Enable URL rewriting for proper routing
+RewriteEngine On
+RewriteBase /
+
+# Route all requests to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]

@@ -1,0 +1,40 @@
+[25-Sep-2025 10:05:30 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 10:05:44 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 10:42:41 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 10:51:55 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 10:51:57 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 11:13:46 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 11:28:55 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 13:53:50 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 14:29:39 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 14:32:37 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 15:04:46 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 15:08:06 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 15:32:17 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 15:46:59 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 15:47:05 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:02:59 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:03:13 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:05:47 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:05:53 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:05:54 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:06:01 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:06:26 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:09:38 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:10:43 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:10:49 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:11:25 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:11:27 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:14:31 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:14:33 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:14:39 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[25-Sep-2025 16:16:27 UTC] PHP Fatal error:  Cannot redeclare App\Http\Middleware\VerifyCsrfToken::$except in /home/tqxbscfi/lyzeestore/app/Http/Middleware/VerifyCsrfToken.php on line 20
+[30-Sep-2025 18:26:04 UTC] PHP Warning:  require(/home/tqxbscfi/lyzeestore/vendor/composer/../symfony/deprecation-contracts/function.php): Failed to open stream: No such file or directory in /home/tqxbscfi/lyzeestore/vendor/composer/autoload_real.php on line 41
+[30-Sep-2025 18:26:04 UTC] PHP Warning:  require(/home/tqxbscfi/lyzeestore/vendor/composer/../symfony/deprecation-contracts/function.php): Failed to open stream: No such file or directory in /home/tqxbscfi/lyzeestore/vendor/composer/autoload_real.php on line 41
+[30-Sep-2025 18:26:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tqxbscfi/lyzeestore/vendor/composer/../symfony/deprecation-contracts/function.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/tqxbscfi/lyzeestore/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/tqxbscfi/lyzeestore/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/tqxbscfi/lyzeestore/vendor/autoload.php(22): ComposerAutoloaderInit9c491b8531eec05ba41a11d9276a5749::getLoader()
+#2 /home/tqxbscfi/lyzeestore/public/index.php(34): require('/home/tqxbscfi/...')
+#3 {main}
+  thrown in /home/tqxbscfi/lyzeestore/vendor/composer/autoload_real.php on line 41
